@@ -1,0 +1,10 @@
+// Problem: 1812J - Unmysterious Language
+// Submission ID: 254328249
+// Verdict: WRONG_ANSWER
+// Language: Mysterious Language
+// Rating: N/A
+// Tags: *special, constructive algorithms, strings
+// Time: 2024-03-31 16:27:13 UTC
+// Link: https://codeforces.com/contest/1812/submission/254328249
+// ==================================================
+

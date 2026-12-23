@@ -1,0 +1,10 @@
+// Problem: 72C - Extraordinarily Nice Numbers
+// Submission ID: 252515744
+// Verdict: WRONG_ANSWER
+// Language: Io
+// Rating: 1200
+// Tags: *special, math
+// Time: 2024-03-20 23:09:58 UTC
+// Link: https://codeforces.com/contest/72/submission/252515744
+// ==================================================
+

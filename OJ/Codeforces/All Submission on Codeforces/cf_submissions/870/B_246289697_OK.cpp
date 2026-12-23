@@ -1,0 +1,10 @@
+// Problem: 870B - Maximum of Maximums of Minimums
+// Submission ID: 246289697
+// Verdict: OK
+// Language: C++20 (GCC 11-64)
+// Rating: 1200
+// Tags: greedy
+// Time: 2024-02-13 21:25:51 UTC
+// Link: https://codeforces.com/contest/870/submission/246289697
+// ==================================================
+

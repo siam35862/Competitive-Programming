@@ -1,0 +1,10 @@
+// Problem: 55B - Smallest number
+// Submission ID: 252940673
+// Verdict: WRONG_ANSWER
+// Language: C++20 (GCC 13-64)
+// Rating: 1600
+// Tags: brute force
+// Time: 2024-03-23 14:17:55 UTC
+// Link: https://codeforces.com/contest/55/submission/252940673
+// ==================================================
+

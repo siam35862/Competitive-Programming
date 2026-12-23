@@ -1,0 +1,10 @@
+// Problem: 977B - Two-gram
+// Submission ID: 263726773
+// Verdict: OK
+// Language: C++20 (GCC 13-64)
+// Rating: 900
+// Tags: implementation, strings
+// Time: 2024-06-02 09:06:50 UTC
+// Link: https://codeforces.com/contest/977/submission/263726773
+// ==================================================
+

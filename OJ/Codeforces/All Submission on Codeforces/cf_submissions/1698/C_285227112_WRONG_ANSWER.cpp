@@ -1,0 +1,10 @@
+// Problem: 1698C - 3SUM Closure
+// Submission ID: 285227112
+// Verdict: WRONG_ANSWER
+// Language: C++23 (GCC 14-64, msys2)
+// Rating: 1300
+// Tags: brute force, data structures
+// Time: 2024-10-10 19:16:42 UTC
+// Link: https://codeforces.com/contest/1698/submission/285227112
+// ==================================================
+

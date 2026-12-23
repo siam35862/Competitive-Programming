@@ -1,0 +1,10 @@
+// Problem: 1999B - Card Game
+// Submission ID: 283747465
+// Verdict: OK
+// Language: C++23 (GCC 14-64, msys2)
+// Rating: 1000
+// Tags: brute force, constructive algorithms, implementation
+// Time: 2024-09-30 11:27:15 UTC
+// Link: https://codeforces.com/contest/1999/submission/283747465
+// ==================================================
+
